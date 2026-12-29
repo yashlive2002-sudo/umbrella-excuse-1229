@@ -3,7 +3,7 @@ import os
 
 EXCUSE = (
     "The tag said wind-resistant, and I resisted for one full second, exactly as long as you resisted "
-    "the snooze button, so please stop blaming the gust for me flipping on the way to your 9 a.m. meeting."
+    "the snooze button, so please stop blaming the gust for me flipping on the way to your nine o'clock meeting."
 )
 
 
